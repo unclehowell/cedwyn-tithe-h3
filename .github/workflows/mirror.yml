@@ -25,7 +25,7 @@ jobs:
         run: |
           set -euo pipefail
           curl --fail --silent --show-error \
-            "https://raw.githubusercontent.com/unclehowell/cedwyn/main/split-repos.json?cb=$(date +%s)" \
+            "https://raw.githubusercontent.com/unclehowell/bucklerfamily-estate/main/split-repos.json?cb=$(date +%s)" \
             -o /tmp/split-repos.json
           python3 - <<'PY' >> "$GITHUB_OUTPUT"
           import json
